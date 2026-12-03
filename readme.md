@@ -1,4 +1,4 @@
-# DukaanOS 🏪⚡
+# DukaanOS 
 **Permission-First Multimodal Operating System for Local Indian Shops**
 
 > Proposed for **Build with Gemini: Pune Metro Edition** | Track: **Local Business and Creator Tools**
